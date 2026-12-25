@@ -1,0 +1,3002 @@
+[
+ {
+  "chapter": 1,
+  "front": "Purpose types to name before a musculoskeletal injection",
+  "back": "Diagnostic, therapeutic, or both (including aspiration), with a stated functional goal",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 1,
+  "front": "Typical duration of relief from intra-articular corticosteroid in knee osteoarthritis",
+  "back": "Weeks up to about 3 months",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 1,
+  "front": "Best framing of a steroid injection for osteoarthritis",
+  "back": "A temporary bridge into exercise therapy and other core care, not a cure",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 1,
+  "front": "Suspected septic joint: injection or aspiration?",
+  "back": "Aspirate before antibiotics; never inject corticosteroid",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 1,
+  "front": "Conventional yearly limit of corticosteroid injections into one large joint",
+  "back": "No more than 3 to 4, at least 3 months apart (expert convention)",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 1,
+  "front": "Two-year trial of triamcinolone 40 mg every 3 months in knee osteoarthritis",
+  "back": "Greater cartilage volume loss than saline with no better pain control",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 1,
+  "front": "Why delay arthroplasty after intra-articular steroid?",
+  "back": "Injection within about 3 months before surgery is linked to higher joint infection rates",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 1,
+  "front": "Typical triamcinolone dose for a large, medium and small joint",
+  "back": "About 40 mg, 20 to 30 mg, and 5 to 10 mg",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 1,
+  "front": "Meaning of firm resistance during injection",
+  "back": "Needle tip likely in tendon, ligament or cartilage; stop and reposition",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 1,
+  "front": "Timing and course of a postinjection flare",
+  "back": "Starts within hours and settles within about 48 hours",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 1,
+  "front": "Timing that suggests infection after injection",
+  "back": "Worsening pain, swelling or fever beyond 48 to 72 hours",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 1,
+  "front": "Electric shock sensation during needle advance",
+  "back": "Withdraw at once and do not inject; needle is near or in a nerve",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 1,
+  "front": "Why avoid intra-articular anesthetic before a culture sample?",
+  "back": "Local anesthetics can inhibit bacterial growth and dilute the specimen",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 1,
+  "front": "Adult intramuscular epinephrine dose for anaphylaxis",
+  "back": "0.3 to 0.5 mg of 1 mg/mL into the anterolateral thigh, repeat every 5 to 15 minutes",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 1,
+  "front": "Value of an anesthetic response 5 to 10 minutes after injection",
+  "back": "Supports the target as a pain source, limited by drug spread and placebo",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 1,
+  "front": "Action after 2 failed passes at a deep target",
+  "back": "Stop and refer for ultrasound or fluoroscopic guidance",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 2,
+  "front": "Morning stiffness duration suggesting inflammatory arthritis",
+  "back": "More than 60 minutes, especially with several swollen joints",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 2,
+  "front": "Hip disease can refer pain to which region?",
+  "back": "The anterior knee (check hip rotation when knee examination is normal)",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 2,
+  "front": "Drug interaction causing Cushing syndrome after triamcinolone",
+  "back": "Ritonavir or cobicistat (strong CYP3A4 inhibitors)",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 2,
+  "front": "Painful limited active but full passive motion suggests what?",
+  "back": "A muscle or tendon problem rather than a joint capsule problem",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 2,
+  "front": "Loss of active and passive external rotation of the shoulder suggests",
+  "back": "Adhesive capsulitis or advanced glenohumeral arthritis",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 2,
+  "front": "Do normal temperature and white count exclude septic arthritis?",
+  "back": "No, especially in older or immunosuppressed adults",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 2,
+  "front": "Synovial white cell count that strongly suggests septic arthritis",
+  "back": "Above 50,000 per microliter, but lower counts do not exclude it",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 2,
+  "front": "Synovial white cell count typical of noninflammatory fluid",
+  "back": "Fewer than 2,000 per microliter",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 2,
+  "front": "Consensus synovial thresholds for chronic prosthetic joint infection",
+  "back": "White cells above 3,000 per microliter or neutrophils above 80%, each one criterion among several",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 2,
+  "front": "Adolescent limping with externally rotated leg and thigh or knee pain",
+  "back": "Slipped capital femoral epiphysis: non-weight-bearing and urgent orthopedics",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 2,
+  "front": "Can serum urate be normal during an acute gout flare?",
+  "back": "Yes; aspirate for crystals and culture",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 2,
+  "front": "Test for suspected early osteonecrosis with normal radiographs",
+  "back": "Magnetic resonance imaging",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 2,
+  "front": "First imaging study usually chosen for chronic hip or knee pain",
+  "back": "Radiographs, weight-bearing when possible",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 2,
+  "front": "Kellgren and Lawrence grade 2",
+  "back": "Definite osteophytes with possible joint space narrowing",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 2,
+  "front": "Corticosteroid effect at the lateral epicondyle at 1 year",
+  "back": "Early relief but worse 1-year outcomes than wait and see",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 2,
+  "front": "WADA rule on injected glucocorticoid in competition",
+  "back": "All injectable routes, including intra-articular, are prohibited since 2022",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 3,
+  "front": "Capacity to consent is judged how?",
+  "back": "For the specific decision: understand, appreciate, reason and express a consistent choice",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 3,
+  "front": "Three parts of the Joint Commission Universal Protocol",
+  "back": "Preprocedure verification, site marking and time-out",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 3,
+  "front": "Number of patient identifiers to confirm before a procedure",
+  "back": "Two, such as name and date of birth",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 3,
+  "front": "Who should interpret for consent in limited English proficiency?",
+  "back": "A qualified medical interpreter, not a child",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 3,
+  "front": "How long can a multiple-dose vial be used after first puncture?",
+  "back": "28 days unless the manufacturer states otherwise",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 3,
+  "front": "Rule for single-dose vials",
+  "back": "One patient only; discard remaining drug",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 3,
+  "front": "Drying time for povidone-iodine skin antisepsis",
+  "back": "About 2 minutes",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 3,
+  "front": "Drying time for alcohol-based chlorhexidine on dry skin",
+  "back": "At least 3 minutes on hairless skin; up to 1 hour in hair",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 3,
+  "front": "Hair removal before injection, if needed",
+  "back": "Clip rather than shave",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 3,
+  "front": "Gel to use when a needle passes near the ultrasound probe",
+  "back": "Sterile gel with a sterile probe cover",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 3,
+  "front": "Latest time to start HIV postexposure prophylaxis",
+  "back": "No more than 72 hours; ideally within hours",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 3,
+  "front": "First step after a needlestick",
+  "back": "Wash the area with soap and water, then report at once",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 3,
+  "front": "Hepatitis C postexposure approach",
+  "back": "No prophylaxis; follow HCV RNA and antibody testing and treat infection",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 3,
+  "front": "Child anaphylaxis epinephrine dose",
+  "back": "0.01 mg/kg intramuscularly, maximum 0.3 mg",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 3,
+  "front": "Technique that raises synovial fluid culture yield",
+  "back": "Inoculate fluid into blood culture bottles plus Gram stain and culture",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 3,
+  "front": "Response to a cluster of septic arthritis after injections",
+  "back": "Stop procedures, preserve vials and records, notify infection control",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 4,
+  "front": "Bleeding risk class of peripheral joint injections (ASRA Pain Medicine)",
+  "back": "Low; anticoagulants are usually continued",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 4,
+  "front": "INR level many clinicians accept for peripheral joint injection",
+  "back": "Up to about 3.0, a practice convention",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 4,
+  "front": "Heparin bridging before a knee injection in a patient on a DOAC?",
+  "back": "Not needed",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 4,
+  "front": "Platelet count often considered acceptable for peripheral joint injection",
+  "back": "Above about 50,000 per microliter (limited evidence)",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 4,
+  "front": "Requirement before needling a joint in severe hemophilia",
+  "back": "Planned factor or other hemostatic correction with the hemophilia center",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 4,
+  "front": "Fat droplets in bloody joint aspirate suggest",
+  "back": "An intra-articular fracture",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 4,
+  "front": "Duration of glucose rise after intra-articular corticosteroid",
+  "back": "Often 3 to 5 days, peaking in the first 1 to 2 days",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 4,
+  "front": "Is there a validated A1c cutoff that forbids joint injection?",
+  "back": "No",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 4,
+  "front": "Glucose level commonly used to delay elective injection",
+  "back": "Above about 300 mg/dL or signs of acute illness (convention)",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 4,
+  "front": "Antibiotic prophylaxis before clean joint injection with a prosthetic valve",
+  "back": "Not recommended",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 4,
+  "front": "Do intra-articular steroids delay live vaccines according to CDC?",
+  "back": "No, they are not considered immunosuppressive for this purpose",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 4,
+  "front": "Neutrophil count below which elective injection is usually postponed",
+  "back": "About 500 per microliter",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 4,
+  "front": "Preferred intra-articular agent in juvenile idiopathic arthritis (ACR)",
+  "back": "Triamcinolone hexacetonide",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 4,
+  "front": "Steroids that cross the placenta more readily",
+  "back": "Fluorinated betamethasone and dexamethasone",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 4,
+  "front": "Precaution for injection in an arm with an arteriovenous fistula",
+  "back": "Avoid compression or tourniquet and check the thrill",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 4,
+  "front": "Eye complications of injected corticosteroid",
+  "back": "Central serous chorioretinopathy and raised intraocular pressure",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 5,
+  "front": "Onset of intra-articular corticosteroid relief",
+  "back": "Usually 24 to 72 hours",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 5,
+  "front": "Hydrocortisone 20 mg equals what dose of triamcinolone and dexamethasone?",
+  "back": "4 mg triamcinolone and 0.75 mg dexamethasone",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 5,
+  "front": "Nonparticulate corticosteroid used for injection",
+  "back": "Dexamethasone sodium phosphate",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 5,
+  "front": "Concentrations of injectable triamcinolone acetonide",
+  "back": "10, 40 and 80 mg/mL",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 5,
+  "front": "Routes the 40 mg/mL triamcinolone label excludes",
+  "back": "Intravenous, intradermal, intraocular, epidural and intrathecal",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 5,
+  "front": "Extended-release triamcinolone approved dose and indication",
+  "back": "32 mg single intra-articular dose for knee osteoarthritis",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 5,
+  "front": "Milligrams per mL of betamethasone sodium phosphate and acetate",
+  "back": "6 mg of betamethasone per mL",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 5,
+  "front": "Local anesthetic preservative that may flocculate steroid suspensions",
+  "back": "Parabens (and phenol); use preservative-free anesthetic",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 5,
+  "front": "Main cause of skin depigmentation and fat atrophy",
+  "back": "Superficial deposition of particulate corticosteroid",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 5,
+  "front": "Tendons not injected into their substance",
+  "back": "Achilles and patellar (and other load-bearing tendons)",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 5,
+  "front": "Other CYP3A4 inhibitor besides ritonavir that raises steroid exposure",
+  "back": "Itraconazole (also cobicistat, ketoconazole)",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 5,
+  "front": "Test to start evaluating suspected adrenal suppression",
+  "back": "Morning serum cortisol",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 5,
+  "front": "Common total dose limit used by many clinicians per visit",
+  "back": "About 80 mg triamcinolone equivalent, without firm evidence",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 5,
+  "front": "Injectable betamethasone and dexamethasone biologic duration",
+  "back": "Long acting",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 5,
+  "front": "Why avoid particulate steroid near end arteries?",
+  "back": "Intra-arterial crystals can occlude vessels and cause ischemia",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 5,
+  "front": "Effect of short response after repeated steroid",
+  "back": "Reassess diagnosis and plan rather than raising the dose",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 6,
+  "front": "Mechanism of local anesthetics",
+  "back": "Block voltage-gated sodium channels in nerve membranes",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 6,
+  "front": "Amide versus ester metabolism",
+  "back": "Amides by the liver; esters by plasma esterases",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 6,
+  "front": "Why anesthetics work poorly in infected tissue",
+  "back": "Acidic tissue keeps more drug charged so it crosses membranes poorly",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 6,
+  "front": "Milligrams per mL in a 1% solution",
+  "back": "10 mg/mL",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 6,
+  "front": "Commonly cited maximum lidocaine dose, plain and with epinephrine",
+  "back": "4.5 mg/kg (about 300 mg) plain; 7 mg/kg (about 500 mg) with epinephrine",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 6,
+  "front": "Commonly cited maximum plain bupivacaine dose",
+  "back": "2.5 mg/kg, about 175 mg",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 6,
+  "front": "Buffering ratio for lidocaine with 8.4% sodium bicarbonate",
+  "back": "About 1 part bicarbonate to 9 parts lidocaine",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 6,
+  "front": "Early signs of local anesthetic systemic toxicity",
+  "back": "Perioral numbness, metallic taste, tinnitus, confusion, twitching",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 6,
+  "front": "Lipid emulsion dose for patients under 70 kg",
+  "back": "20% lipid 1.5 mL/kg bolus over 2 to 3 minutes, then 0.25 mL/kg/min",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 6,
+  "front": "Lipid emulsion dose for patients 70 kg or more",
+  "back": "100 mL bolus over 2 to 3 minutes, then about 250 mL over 15 to 20 minutes",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 6,
+  "front": "Upper limit of lipid emulsion in toxicity",
+  "back": "About 12 mL/kg",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 6,
+  "front": "Epinephrine dose in local anesthetic toxicity arrest",
+  "back": "1 microgram/kg or less",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 6,
+  "front": "Drugs to avoid in local anesthetic toxicity",
+  "back": "Vasopressin, calcium channel blockers, beta blockers and lidocaine",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 6,
+  "front": "Intra-articular use linked to glenohumeral chondrolysis",
+  "back": "Continuous anesthetic infusion by pain pump",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 6,
+  "front": "Cyanosis unresponsive to oxygen after benzocaine",
+  "back": "Methemoglobinemia; treat with methylene blue 1 mg/kg if significant (contraindicated in G6PD deficiency)",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 6,
+  "front": "Observation after local anesthetic toxicity with cardiovascular instability",
+  "back": "At least 4 to 6 hours; longer after cardiac arrest",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 7,
+  "front": "What two sugars make up hyaluronan?",
+  "back": "Repeating units of glucuronic acid and N-acetylglucosamine.",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 7,
+  "front": "Which joint lining cells secrete hyaluronan?",
+  "back": "Type B synoviocytes.",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 7,
+  "front": "How does osteoarthritis change synovial hyaluronan?",
+  "back": "Both concentration and molecular weight fall.",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 7,
+  "front": "For what is intra-articular hyaluronic acid FDA labeled?",
+  "back": "Knee osteoarthritis pain after inadequate response to conservative therapy and simple analgesics.",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 7,
+  "front": "How does the FDA regulate intra-articular hyaluronic acid?",
+  "back": "As a medical device, not as a drug.",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 7,
+  "front": "ACR 2019 position on hyaluronic acid for hip osteoarthritis?",
+  "back": "Strong recommendation against.",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 7,
+  "front": "ACR 2019 position on hyaluronic acid for knee osteoarthritis?",
+  "back": "Conditional recommendation against.",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 7,
+  "front": "AAOS 2021 position on hyaluronic acid for knee osteoarthritis?",
+  "back": "Not recommended for routine use.",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 7,
+  "front": "When does hyaluronic acid's effect commonly peak?",
+  "back": "About 5 to 13 weeks after injection.",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 7,
+  "front": "Which antiseptics can precipitate hyaluronan?",
+  "back": "Quaternary ammonium salts such as benzalkonium chloride.",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 7,
+  "front": "Which allergy history matters for avian hyaluronic acid products?",
+  "back": "Allergy to avian proteins such as chicken, eggs or feathers.",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 7,
+  "front": "Timing of a severe sterile reaction after hyaluronic acid?",
+  "back": "Usually 24 to 72 hours after injection, often after a repeat course.",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 7,
+  "front": "First step for a hot swollen knee after hyaluronic acid?",
+  "back": "Aspirate for cell count, Gram stain, culture and crystals before antibiotics or steroid.",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 7,
+  "front": "What to do with a knee effusion before viscosupplementation?",
+  "back": "Aspirate it first; withhold the injection if it is turbid.",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 7,
+  "front": "Usual minimum interval before repeating a hyaluronic acid course?",
+  "back": "At least 6 months, with documented benefit.",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 7,
+  "front": "Does anticoagulation usually prevent a knee hyaluronic acid injection?",
+  "back": "No; peripheral joint injection is low bleeding risk and anticoagulants are usually continued.",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 8,
+  "front": "What defines platelet-rich plasma?",
+  "back": "Autologous plasma with platelets concentrated above the whole blood baseline.",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 8,
+  "front": "Normal platelet count range?",
+  "back": "About 150,000 to 450,000 per microliter.",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 8,
+  "front": "Which leukocyte type of PRP is often preferred inside joints?",
+  "back": "Leukocyte-poor PRP.",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 8,
+  "front": "Which anticoagulants are commonly used when drawing PRP?",
+  "back": "Citrate solutions such as ACD-A or sodium citrate.",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 8,
+  "front": "How are FDA-cleared PRP kits mainly labeled?",
+  "back": "For preparing platelet concentrate to mix with bone graft; joint injection is off-label.",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 8,
+  "front": "ACR 2019 on PRP for knee and hip osteoarthritis?",
+  "back": "Strong recommendation against.",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 8,
+  "front": "AAOS 2021 on PRP for knee osteoarthritis?",
+  "back": "May reduce pain and improve function; limited-strength statement.",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 8,
+  "front": "Result of the large saline-controlled knee PRP trial published in 2021?",
+  "back": "No significant difference in pain or medial tibial cartilage volume at 12 months.",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 8,
+  "front": "PRP versus saline in Achilles tendinopathy with eccentric exercise?",
+  "back": "No added benefit in a randomized trial.",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 8,
+  "front": "Regulatory status of enzymatic adipose stromal vascular fraction?",
+  "back": "More than minimally manipulated; requires FDA approval.",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 8,
+  "front": "Are umbilical cord or amniotic joint injections approved for osteoarthritis?",
+  "back": "No; they are unapproved and have caused safety warnings.",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 8,
+  "front": "Where should local anesthetic go during tendon PRP?",
+  "back": "Skin and peritendon only, keeping it out of the target.",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 8,
+  "front": "Platelet dose from 800,000 per microliter in 4 mL?",
+  "back": "3.2 billion platelets.",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 8,
+  "front": "Common platelet threshold below which PRP is usually avoided?",
+  "back": "About 100,000 per microliter in many protocols.",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 8,
+  "front": "Expected course after tendon PRP?",
+  "back": "A pain flare for several days, then slow improvement over weeks to months.",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 8,
+  "front": "Key safety step when processing autologous blood?",
+  "back": "Label every tube and syringe with 2 patient identifiers and keep samples separate.",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 9,
+  "front": "Usual dextrose concentrations for prolotherapy?",
+  "back": "12.5% to 15% at entheses and 25% intra-articularly.",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 9,
+  "front": "How to make 10 mL of 25% dextrose?",
+  "back": "5 mL of 50% dextrose plus 5 mL of 1% lidocaine.",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 9,
+  "front": "ACR 2019 on prolotherapy for knee and hip osteoarthritis?",
+  "back": "Conditional recommendation against.",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 9,
+  "front": "Why touch bone before injecting dextrose near the thorax?",
+  "back": "To control depth and avoid pneumothorax.",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 9,
+  "front": "Mechanism of botulinum toxin?",
+  "back": "Blocks acetylcholine release by cleaving vesicle docking proteins.",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 9,
+  "front": "Which protein do type A botulinum toxins cleave?",
+  "back": "SNAP-25.",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 9,
+  "front": "Are botulinum toxin units interchangeable between products?",
+  "back": "No; each product has its own potency units.",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 9,
+  "front": "When does botulinum toxin act and wear off?",
+  "back": "Onset 3 to 10 days, peak 2 to 6 weeks, lasting about 3 months.",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 9,
+  "front": "Minimum usual interval between botulinum treatments?",
+  "back": "12 weeks.",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 9,
+  "front": "Adult onabotulinumtoxinA ceiling over 3 months?",
+  "back": "400 units across all indications.",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 9,
+  "front": "Botulinum toxin boxed warning?",
+  "back": "Distant spread of effect causing dysphagia, dyspnea or generalized weakness.",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 9,
+  "front": "Which neuromuscular disorders make botulinum toxin hazardous?",
+  "back": "Myasthenia gravis, Lambert-Eaton syndrome and motor neuron disease.",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 9,
+  "front": "Units per 0.1 mL when 100 units are diluted in 2 mL?",
+  "back": "5 units.",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 9,
+  "front": "Main local risk of botulinum toxin for lateral elbow pain?",
+  "back": "Temporary finger and wrist extension weakness.",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 9,
+  "front": "Key cautions with injected ketorolac?",
+  "back": "NSAID risks apply: kidney disease, bleeding, ulcer and heart failure. The label contraindicates use with aspirin or other NSAIDs.",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 9,
+  "front": "Common phenol concentration for spasticity nerve blocks?",
+  "back": "About 3% to 7%.",
+  "domain": "injectates"
+ },
+ {
+  "chapter": 10,
+  "front": "Speed of sound assumed by ultrasound machines?",
+  "back": "About 1,540 meters per second.",
+  "domain": "guidance"
+ },
+ {
+  "chapter": 10,
+  "front": "Effect of raising probe frequency?",
+  "back": "Better resolution but less penetration.",
+  "domain": "guidance"
+ },
+ {
+  "chapter": 10,
+  "front": "Best probe for superficial musculoskeletal targets?",
+  "back": "High-frequency linear probe.",
+  "domain": "guidance"
+ },
+ {
+  "chapter": 10,
+  "front": "Best probe for deep targets such as the hip?",
+  "back": "Lower-frequency curvilinear probe.",
+  "domain": "guidance"
+ },
+ {
+  "chapter": 10,
+  "front": "What is anisotropy?",
+  "back": "Tendon echogenicity changing with beam angle, dark when off perpendicular.",
+  "domain": "guidance"
+ },
+ {
+  "chapter": 10,
+  "front": "How do nerves look in short axis?",
+  "back": "Honeycomb pattern of dark fascicles in a bright background.",
+  "domain": "guidance"
+ },
+ {
+  "chapter": 10,
+  "front": "How do you distinguish artery from vein on ultrasound?",
+  "back": "Veins compress easily; arteries pulsate and resist compression.",
+  "domain": "guidance"
+ },
+ {
+  "chapter": 10,
+  "front": "Ultrasound appearance of simple fluid?",
+  "back": "Anechoic, compressible, without Doppler flow, with posterior enhancement.",
+  "domain": "guidance"
+ },
+ {
+  "chapter": 10,
+  "front": "What causes acoustic shadowing?",
+  "back": "Strongly reflecting or absorbing structures such as bone, calcification or gas.",
+  "domain": "guidance"
+ },
+ {
+  "chapter": 10,
+  "front": "What is the double contour sign?",
+  "back": "Bright line on the cartilage surface suggesting urate deposition.",
+  "domain": "guidance"
+ },
+ {
+  "chapter": 10,
+  "front": "Which Doppler mode is most sensitive to slow flow?",
+  "back": "Power Doppler.",
+  "domain": "guidance"
+ },
+ {
+  "chapter": 10,
+  "front": "How should the probe be handled to detect small vessels?",
+  "back": "Very lightly, so compression does not collapse them.",
+  "domain": "guidance"
+ },
+ {
+  "chapter": 10,
+  "front": "What artifact does beam thickness create for needles?",
+  "back": "A needle beside the target can appear inside it.",
+  "domain": "guidance"
+ },
+ {
+  "chapter": 10,
+  "front": "Probe preparation for a guided puncture?",
+  "back": "Sterile cover and sterile gel, then clean and disinfect per protocol.",
+  "domain": "guidance"
+ },
+ {
+  "chapter": 10,
+  "front": "What is required to bill ultrasound-guided major joint injection?",
+  "back": "A permanently recorded image and a written report.",
+  "domain": "guidance"
+ },
+ {
+  "chapter": 10,
+  "front": "What should a finding persist through before calling it a tear?",
+  "back": "Angle correction, two planes and movement.",
+  "domain": "guidance"
+ },
+ {
+  "chapter": 11,
+  "front": "How does needle gauge relate to diameter?",
+  "back": "Higher gauge number means a thinner needle.",
+  "domain": "guidance"
+ },
+ {
+  "chapter": 11,
+  "front": "Which needle suits thick knee fluid?",
+  "back": "About 18 gauge.",
+  "domain": "guidance"
+ },
+ {
+  "chapter": 11,
+  "front": "Usual needle for adult hip injection?",
+  "back": "22 gauge, 3.5 inch spinal needle under guidance.",
+  "domain": "guidance"
+ },
+ {
+  "chapter": 11,
+  "front": "Maximum plain lidocaine dose?",
+  "back": "About 4.5 mg per kg, not exceeding 300 mg.",
+  "domain": "guidance"
+ },
+ {
+  "chapter": 11,
+  "front": "Why let antiseptic dry?",
+  "back": "Drying is needed for antisepsis and reduces sting.",
+  "domain": "guidance"
+ },
+ {
+  "chapter": 11,
+  "front": "How do you change needle direction deep in tissue?",
+  "back": "Withdraw near the skin and redirect.",
+  "domain": "guidance"
+ },
+ {
+  "chapter": 11,
+  "front": "What does in-plane technique show?",
+  "back": "The whole needle shaft and tip along the probe long axis.",
+  "domain": "guidance"
+ },
+ {
+  "chapter": 11,
+  "front": "Hazard of out-of-plane technique?",
+  "back": "The dot may be shaft rather than tip.",
+  "domain": "guidance"
+ },
+ {
+  "chapter": 11,
+  "front": "What is indirect ultrasound guidance?",
+  "back": "Scanning to mark depth and path, then injecting without real-time view.",
+  "domain": "guidance"
+ },
+ {
+  "chapter": 11,
+  "front": "Knee approach most accurate by landmarks without effusion?",
+  "back": "Lateral midpatellar, about 93% in one fluoroscopy-confirmed study.",
+  "domain": "guidance"
+ },
+ {
+  "chapter": 11,
+  "front": "What does sudden electric pain during injection indicate?",
+  "back": "Possible nerve contact: stop, withdraw slightly and reassess.",
+  "domain": "guidance"
+ },
+ {
+  "chapter": 11,
+  "front": "What should you do if injection meets firm resistance?",
+  "back": "Reposition; never force fluid into a tendon.",
+  "domain": "guidance"
+ },
+ {
+  "chapter": 11,
+  "front": "When is image guidance most needed?",
+  "back": "Deep, small, distorted, high-risk, diagnostic or expensive-injectate targets.",
+  "domain": "guidance"
+ },
+ {
+  "chapter": 11,
+  "front": "What to do if the needle tip is lost on screen?",
+  "back": "Stop advancing and move the probe to find it.",
+  "domain": "guidance"
+ },
+ {
+  "chapter": 11,
+  "front": "Effect of bicarbonate added to lidocaine?",
+  "back": "Reduces injection sting.",
+  "domain": "guidance"
+ },
+ {
+  "chapter": 11,
+  "front": "First steps in a vasovagal episode?",
+  "back": "Stop, lay the patient flat, raise the legs and monitor.",
+  "domain": "guidance"
+ },
+ {
+  "chapter": 12,
+  "front": "Normal synovial white cell count?",
+  "back": "Under about 200 per microliter, under 25% neutrophils.",
+  "domain": "guidance"
+ },
+ {
+  "chapter": 12,
+  "front": "White count in noninflammatory fluid?",
+  "back": "Generally under 2,000 per microliter.",
+  "domain": "guidance"
+ },
+ {
+  "chapter": 12,
+  "front": "White count in inflammatory fluid?",
+  "back": "About 2,000 to 50,000 per microliter or higher.",
+  "domain": "guidance"
+ },
+ {
+  "chapter": 12,
+  "front": "Does any synovial count exclude septic arthritis?",
+  "back": "No.",
+  "domain": "guidance"
+ },
+ {
+  "chapter": 12,
+  "front": "Appearance of urate crystals?",
+  "back": "Needle shaped, strongly negatively birefringent, yellow when parallel to the compensator.",
+  "domain": "guidance"
+ },
+ {
+  "chapter": 12,
+  "front": "Appearance of calcium pyrophosphate crystals?",
+  "back": "Rhomboid, weakly positively birefringent, blue when parallel.",
+  "domain": "guidance"
+ },
+ {
+  "chapter": 12,
+  "front": "Can crystals and infection coexist?",
+  "back": "Yes; culture and treat if infection is possible.",
+  "domain": "guidance"
+ },
+ {
+  "chapter": 12,
+  "front": "Which tube additives should be avoided for crystal analysis?",
+  "back": "Lithium heparin and powdered EDTA.",
+  "domain": "guidance"
+ },
+ {
+  "chapter": 12,
+  "front": "What does lipohemarthrosis indicate?",
+  "back": "Intra-articular fracture.",
+  "domain": "guidance"
+ },
+ {
+  "chapter": 12,
+  "front": "Which should come first before antibiotics in suspected septic joint?",
+  "back": "Joint aspiration and blood cultures, unless delay endangers an unstable patient.",
+  "domain": "guidance"
+ },
+ {
+  "chapter": 12,
+  "front": "If very little fluid and infection is possible, what test first?",
+  "back": "Culture, then crystals and cell count.",
+  "domain": "guidance"
+ },
+ {
+  "chapter": 12,
+  "front": "Approximate chronic prosthetic joint infection thresholds?",
+  "back": "About 3,000 white cells and 80% neutrophils.",
+  "domain": "guidance"
+ },
+ {
+  "chapter": 12,
+  "front": "Where to test in suspected disseminated gonococcal infection?",
+  "back": "Urethra, cervix, rectum and pharynx by nucleic acid testing.",
+  "domain": "guidance"
+ },
+ {
+  "chapter": 12,
+  "front": "Workup for calcium pyrophosphate disease in a younger adult?",
+  "back": "Calcium, parathyroid function, iron studies, magnesium, phosphate and alkaline phosphatase.",
+  "domain": "guidance"
+ },
+ {
+  "chapter": 12,
+  "front": "Serum urate target on urate-lowering therapy?",
+  "back": "Below 6 mg/dL.",
+  "domain": "guidance"
+ },
+ {
+  "chapter": 12,
+  "front": "Does a normal serum urate during a flare exclude gout?",
+  "back": "No.",
+  "domain": "guidance"
+ },
+ {
+  "chapter": 13,
+  "front": "Earliest bedside clue to a glenohumeral source of pain",
+  "back": "Loss of passive external rotation with the elbow at the side",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 13,
+  "front": "Exam maneuver that reproduces acromioclavicular joint pain",
+  "back": "Cross-body adduction, with pain at the top of the shoulder",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 13,
+  "front": "Radiograph view in the plane of the scapula for glenohumeral joint space",
+  "back": "Grashey (true anteroposterior) view",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 13,
+  "front": "Radiograph view for the acromioclavicular joint",
+  "back": "Zanca view, angled about 10 to 15 degrees cephalad",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 13,
+  "front": "Landmark entry point for posterior glenohumeral injection",
+  "back": "About 2 cm below and 1 to 2 cm medial to the posterolateral acromion, aiming at the coracoid",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 13,
+  "front": "Structures to avoid medial to the posterior glenoid rim",
+  "back": "Suprascapular nerve and vessels in the spinoglenoid notch",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 13,
+  "front": "Ultrasound target for posterior glenohumeral injection",
+  "back": "Between humeral head cartilage and posterior labrum, deep to the capsule",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 13,
+  "front": "Where must an anterior shoulder needle stay relative to the coracoid?",
+  "back": "Lateral to it; the brachial plexus and axillary vessels lie medial and deep",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 13,
+  "front": "Boundaries of the rotator interval",
+  "back": "Gap between supraspinatus and subscapularis, with the coracohumeral ligament as roof",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 13,
+  "front": "Typical glenohumeral corticosteroid injection for an adult",
+  "back": "Triamcinolone 40 mg with about 4 mL of 1% lidocaine",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 13,
+  "front": "Capacity of the acromioclavicular joint",
+  "back": "About 1 to 2 mL; inject 0.5 to 1 mL",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 13,
+  "front": "Usual ultrasound approach to the acromioclavicular joint",
+  "back": "Out-of-plane, with the probe bridging clavicle and acromion",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 13,
+  "front": "Soft swelling over the acromioclavicular joint that refills after aspiration suggests",
+  "back": "Geyser phenomenon from a large rotator cuff tear",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 13,
+  "front": "Interval many surgeons require between shoulder corticosteroid and arthroplasty",
+  "back": "About 3 months",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 13,
+  "front": "AAOS position on hyaluronic acid for glenohumeral osteoarthritis",
+  "back": "Evidence does not support its use",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 13,
+  "front": "Expected glucose effect after shoulder corticosteroid in diabetes",
+  "back": "Rise for about 24 to 72 hours; monitor more often",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 14,
+  "front": "Usual target of a subacromial injection",
+  "back": "The subacromial-subdeltoid bursa above the supraspinatus",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 14,
+  "front": "Painful arc of abduction in rotator cuff related pain",
+  "back": "About 60 to 120 degrees",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 14,
+  "front": "Test showing inward drift from a held externally rotated position",
+  "back": "External rotation lag sign, suggesting a substantial cuff tear",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 14,
+  "front": "Management of traumatic inability to elevate the arm with full passive motion",
+  "back": "Early imaging and prompt surgical referral for possible acute full-thickness tear",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 14,
+  "front": "Typical subacromial corticosteroid dose",
+  "back": "Triamcinolone 20 to 40 mg with 4 to 8 mL of 1% lidocaine",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 14,
+  "front": "Posterolateral landmark entry for subacromial injection",
+  "back": "1 to 2 cm below the posterolateral acromion, directed anteromedially and slightly upward",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 14,
+  "front": "Patient position that exposes the supraspinatus on ultrasound",
+  "back": "Hand on the back pocket with elbow backward (modified Crass position)",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 14,
+  "front": "Ultrasound location of the bursal needle tip",
+  "back": "Between the two bright peribursal fat lines, superficial to the supraspinatus",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 14,
+  "front": "Artifact that mimics a tendon tear when the beam is oblique",
+  "back": "Anisotropy, which disappears when the probe is perpendicular to fibers",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 14,
+  "front": "Meaning of restored strength after subacromial lidocaine",
+  "back": "Pain inhibition with a likely intact, functional cuff",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 14,
+  "front": "Time course of benefit from subacromial corticosteroid",
+  "back": "Weeks, largely fading by 3 to 6 months",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 14,
+  "front": "Treatment with the most durable evidence for cuff related pain",
+  "back": "Structured progressive exercise for at least 12 weeks",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 14,
+  "front": "Why never inject corticosteroid into a tendon?",
+  "back": "It weakens collagen and may hasten rupture",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 14,
+  "front": "Nerve blocked in the supraspinous fossa for shoulder pain",
+  "back": "Suprascapular nerve",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 14,
+  "front": "Main complication to prevent during suprascapular nerve block",
+  "back": "Pneumothorax",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 14,
+  "front": "Conditions to suspect with bilateral shoulder pain and morning stiffness after age 50",
+  "back": "Polymyalgia rheumatica; check inflammatory markers and ask about giant cell arteritis symptoms",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 15,
+  "front": "Origin of the long head of biceps",
+  "back": "Supraglenoid tubercle and superior labrum",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 15,
+  "front": "Sudden pop with a bulge in the lower arm",
+  "back": "Rupture of the long head of biceps (Popeye appearance)",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 15,
+  "front": "Usual treatment of proximal biceps rupture in an older adult",
+  "back": "Nonoperative care with strengthening",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 15,
+  "front": "Exam test for distal biceps tendon rupture",
+  "back": "Hook test",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 15,
+  "front": "Empty bicipital groove with a medially displaced tendon implies",
+  "back": "Biceps instability, often with a subscapularis tear",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 15,
+  "front": "Vessel to avoid during biceps sheath injection",
+  "back": "Ascending branch of the anterior circumflex humeral artery",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 15,
+  "front": "Typical biceps sheath corticosteroid dose",
+  "back": "Triamcinolone 10 to 20 mg with 2 to 3 mL of 1% lidocaine",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 15,
+  "front": "Ultrasound sign of correct biceps sheath injection",
+  "back": "A ring of fluid around an unchanged tendon",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 15,
+  "front": "Mineral in calcific tendinopathy",
+  "back": "Calcium hydroxyapatite",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 15,
+  "front": "Most common tendon in calcific tendinopathy",
+  "back": "Supraspinatus, about 1 to 2 cm from its insertion",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 15,
+  "front": "Most painful phase of calcific tendinopathy",
+  "back": "Resorptive phase, when the deposit is soft and toothpaste-like",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 15,
+  "front": "Radiographic look of a resorbing calcium deposit",
+  "back": "Faint, fluffy, poorly defined",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 15,
+  "front": "Common lavage needle for ultrasound-guided barbotage",
+  "back": "18 gauge, after bursal anesthesia",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 15,
+  "front": "How to finish a barbotage",
+  "back": "Subacromial bursal corticosteroid injection to reduce crystal bursitis",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 15,
+  "front": "Sham-controlled evidence on calcific lavage",
+  "back": "A 2023 randomized trial found no clear added benefit over sham",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 15,
+  "front": "Purulent fluid during barbotage requires",
+  "back": "Stop, no corticosteroid, send culture and arrange urgent evaluation",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 16,
+  "front": "Hallmark of adhesive capsulitis on examination",
+  "back": "Loss of both active and passive motion, external rotation first",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 16,
+  "front": "Two conditions strongly associated with frozen shoulder",
+  "back": "Diabetes and thyroid disease",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 16,
+  "front": "Three stages of frozen shoulder",
+  "back": "Painful (freezing), stiff (frozen), thawing",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 16,
+  "front": "Typical overall duration of frozen shoulder",
+  "back": "About 1 to 3 years, sometimes with residual limitation",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 16,
+  "front": "Radiograph findings in frozen shoulder",
+  "back": "Usually normal or mild osteopenia",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 16,
+  "front": "Seizure with a shoulder that will not externally rotate: exclude",
+  "back": "Locked posterior dislocation with an axillary view",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 16,
+  "front": "Best-supported early intervention for painful-stage capsulitis",
+  "back": "Intra-articular corticosteroid plus gentle exercise",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 16,
+  "front": "Typical intra-articular steroid dose for frozen shoulder",
+  "back": "Triamcinolone 20 to 40 mg with 3 to 5 mL lidocaine",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 16,
+  "front": "Usual total volume for shoulder hydrodilatation",
+  "back": "About 20 to 40 mL as tolerated",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 16,
+  "front": "Is capsular rupture required during hydrodilatation?",
+  "back": "No",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 16,
+  "front": "UK FROST trial result",
+  "back": "No clinically superior option among manipulation, arthroscopic release and physiotherapy with injection",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 16,
+  "front": "Nerve at risk below the capsule during arthroscopic release",
+  "back": "Axillary nerve",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 16,
+  "front": "Exercise pain guide in the painful stage",
+  "back": "Pain should settle within a few hours, not last into the next day",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 16,
+  "front": "Ultrasound findings supporting adhesive capsulitis",
+  "back": "Thickened coracohumeral ligament and rotator interval, poor supraspinatus gliding",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 16,
+  "front": "Surgeon who used the term frozen shoulder in 1934",
+  "back": "Ernest Amory Codman",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 16,
+  "front": "When to refer persistent frozen shoulder",
+  "back": "Disabling stiffness after about 6 to 12 months of good nonoperative care",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 17,
+  "front": "Standard entry for elbow joint aspiration",
+  "back": "Lateral soft spot between lateral epicondyle, radial head and olecranon, elbow at 90 degrees",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 17,
+  "front": "Nerve behind the medial epicondyle",
+  "back": "Ulnar nerve",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 17,
+  "front": "Tendon most involved in lateral elbow tendinopathy",
+  "back": "Extensor carpi radialis brevis origin",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 17,
+  "front": "Resisted wrist extension test for tennis elbow",
+  "back": "Cozen test",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 17,
+  "front": "Long-term effect of corticosteroid for lateral epicondylitis",
+  "back": "Short-term relief but higher recurrence and worse 6 to 12 month outcomes",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 17,
+  "front": "Natural history of lateral elbow tendinopathy",
+  "back": "Most improve within 12 to 24 months",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 17,
+  "front": "Deep pain a few cm below the lateral epicondyle with painful resisted supination",
+  "back": "Radial tunnel syndrome (posterior interosseous nerve)",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 17,
+  "front": "First step for a warm, red olecranon bursa",
+  "back": "Aspirate for culture, cell count and crystals before antibiotics",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 17,
+  "front": "Most common organism in septic olecranon bursitis",
+  "back": "Staphylococcus aureus",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 17,
+  "front": "Bursal fluid white cell count in infection",
+  "back": "Often much lower than in septic joints; modest counts do not exclude infection",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 17,
+  "front": "Management of uninfected olecranon bursitis",
+  "back": "Padding, compression, avoid leaning; routine corticosteroid discouraged",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 17,
+  "front": "Path used to reduce leakage after bursa aspiration",
+  "back": "Lateral Z-track",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 17,
+  "front": "Raised posterior fat pad after elbow trauma",
+  "back": "Effusion with likely occult fracture, often radial head in adults",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 17,
+  "front": "Toddler with arm held pronated after a pull",
+  "back": "Radial head subluxation; reduce by hyperpronation or supination with flexion",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 17,
+  "front": "Common serum urate treatment target in gout",
+  "back": "Below 6 mg/dL",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 17,
+  "front": "Needle gauge for elbow or bursa aspiration",
+  "back": "18 to 20 gauge",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 18,
+  "front": "Entry point for radiocarpal joint injection",
+  "back": "About 1 cm distal to Lister tubercle, in the soft spot between the third and fourth extensor compartments.",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 18,
+  "front": "Needle angle for dorsal radiocarpal injection and why",
+  "back": "About 10 degrees proximal, to match the palmar tilt of the distal radius.",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 18,
+  "front": "Tendons of the first dorsal compartment",
+  "back": "Abductor pollicis longus and extensor pollicis brevis.",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 18,
+  "front": "Tendon in the third dorsal compartment",
+  "back": "Extensor pollicis longus, which hooks around Lister tubercle.",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 18,
+  "front": "Common cause of failed de Quervain injection",
+  "back": "A septum creating a separate extensor pollicis brevis subcompartment that received no drug.",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 18,
+  "front": "Nerve at risk during first compartment injection",
+  "back": "Superficial branch of the radial nerve.",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 18,
+  "front": "Typical corticosteroid dose for first compartment injection",
+  "back": "Triamcinolone about 10 mg with 0.5 to 1 mL of 1% lidocaine.",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 18,
+  "front": "Intersection syndrome location",
+  "back": "Dorsoradial forearm about 4 to 8 cm proximal to Lister tubercle, where the first compartment crosses the second.",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 18,
+  "front": "Snuffbox tenderness after a fall with normal radiographs",
+  "back": "Immobilize in a thumb spica and repeat imaging in 10 to 14 days, or obtain MRI or CT.",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 18,
+  "front": "Eichhoff test versus Finkelstein test",
+  "back": "Eichhoff: patient grips thumb and ulnar deviates. Finkelstein: examiner pulls the thumb into ulnar deviation.",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 18,
+  "front": "Safe first step for a pulsatile volar radial wrist mass",
+  "back": "Ultrasound with Doppler to define the radial artery and exclude an aneurysm.",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 18,
+  "front": "Priority tests when wrist aspirate is only a few drops",
+  "back": "Gram stain and culture first, then crystals, then cell count.",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 18,
+  "front": "Sudden inability to lift thumb off a flat table after wrist injection",
+  "back": "Possible extensor pollicis longus rupture; refer promptly.",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 18,
+  "front": "Typical DRUJ injectate",
+  "back": "0.5 to 1 mL containing triamcinolone 10 to 20 mg.",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 18,
+  "front": "Usual limit for first compartment corticosteroid injections before surgical referral",
+  "back": "About 2 well-placed injections.",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 18,
+  "front": "Most common origin of dorsal wrist ganglion",
+  "back": "Near the scapholunate ligament.",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 19,
+  "front": "Why is thenar skin spared in carpal tunnel syndrome?",
+  "back": "The palmar cutaneous branch of the median nerve passes superficial to the flexor retinaculum.",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 19,
+  "front": "Structures within the carpal tunnel",
+  "back": "Median nerve plus 9 tendons: 4 FDS, 4 FDP and flexor pollicis longus.",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 19,
+  "front": "First-line treatment for mild carpal tunnel syndrome",
+  "back": "Night splint holding the wrist in neutral.",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 19,
+  "front": "AAOS 2024 position on corticosteroid injection for carpal tunnel",
+  "back": "Gives no long-term improvement; relief is short term.",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 19,
+  "front": "Indications for prompt carpal tunnel release",
+  "back": "Thenar weakness or atrophy, constant numbness, denervation on EMG or severe conduction abnormality.",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 19,
+  "front": "Landmark entry for carpal tunnel injection",
+  "back": "Proximal wrist crease just ulnar to palmaris longus, 30 to 45 degrees, aiming toward the ring finger.",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 19,
+  "front": "Electric pain into fingers during carpal tunnel injection",
+  "back": "Do not inject; withdraw and redirect more ulnarly.",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 19,
+  "front": "Ultrasound median nerve area supporting carpal tunnel syndrome",
+  "back": "Roughly above 10 to 12 square millimeters at the pisiform; laboratory cutoffs vary.",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 19,
+  "front": "Preferred ultrasound approach for carpal tunnel hydrodissection",
+  "back": "In-plane from the ulnar side, keeping the ulnar artery and nerve in view.",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 19,
+  "front": "Nerve swelling during injection means",
+  "back": "Intraneural injection: stop and reposition.",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 19,
+  "front": "Numbness of the ulnar dorsum of the hand localizes the ulnar lesion",
+  "back": "Proximal to the wrist, usually the elbow, because the dorsal cutaneous branch arises above the wrist.",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 19,
+  "front": "Froment sign",
+  "back": "Thumb IP flexes to hold paper because adductor pollicis is weak (ulnar neuropathy).",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 19,
+  "front": "Night splint position for cubital tunnel syndrome",
+  "back": "Elbow held at about 40 to 60 degrees of flexion.",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 19,
+  "front": "Hypothenar hammer syndrome",
+  "back": "Ulnar artery thrombosis or aneurysm from repetitive palm striking; needs vascular imaging.",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 19,
+  "front": "Ulnar nerve block at the wrist, needle placement",
+  "back": "Ulnar side, deep to flexor carpi ulnaris; the nerve lies ulnar to the artery.",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 19,
+  "front": "Systemic condition suggested by bilateral carpal tunnel and biceps rupture in an older man",
+  "back": "Transthyretin amyloidosis.",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 20,
+  "front": "Pulley involved in trigger finger",
+  "back": "A1 pulley over the metacarpal head.",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 20,
+  "front": "Green grade 3 trigger finger",
+  "back": "Locking that needs passive extension or inability to actively flex fully.",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 20,
+  "front": "Kanavel signs",
+  "back": "Fusiform swelling, flexed posture, tenderness along the sheath, pain on passive extension.",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 20,
+  "front": "Typical trigger finger injectate",
+  "back": "Triamcinolone about 10 mg with 0.5 to 1 mL lidocaine into the sheath.",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 20,
+  "front": "Syringe swings with fingertip motion during trigger injection",
+  "back": "Needle is in tendon; withdraw slightly until flow is free.",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 20,
+  "front": "Effect of diabetes on trigger finger injection",
+  "back": "Lower success, more multiple digits, and glucose may rise for several days.",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 20,
+  "front": "Nerve especially at risk at the thumb A1 pulley",
+  "back": "Radial digital nerve, which crosses obliquely.",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 20,
+  "front": "Pulley to preserve during release to avoid bowstringing",
+  "back": "A2 pulley.",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 20,
+  "front": "Management of pediatric trigger thumb",
+  "back": "Observation and stretching; release if persistent. Injection is not standard.",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 20,
+  "front": "ACR 2019 strong recommendation for thumb base osteoarthritis",
+  "back": "First carpometacarpal orthosis.",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 20,
+  "front": "ACR 2019 position on hyaluronic acid for first CMC joint",
+  "back": "Conditionally recommended against.",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 20,
+  "front": "Vessel at risk near the first CMC joint",
+  "back": "Radial artery crossing the anatomical snuffbox.",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 20,
+  "front": "Thumb CMC injectate",
+  "back": "Triamcinolone 10 to 20 mg with 0.5 mL lidocaine, total 0.5 to 1 mL.",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 20,
+  "front": "Approach for MCP or PIP joint injection",
+  "back": "Dorsolateral, beside the extensor mechanism, with slight flexion and traction.",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 20,
+  "front": "Sudden loss of fingertip flexion after repeated sheath injections",
+  "back": "Flexor tendon rupture; urgent hand surgery referral.",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 20,
+  "front": "Eaton-Littler stage 4",
+  "back": "Thumb base arthritis with scaphotrapeziotrapezoid involvement.",
+  "domain": "upper_extremity"
+ },
+ {
+  "chapter": 21,
+  "front": "Is landmark-only hip injection recommended?",
+  "back": "No. Use ultrasound or fluoroscopic guidance.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 21,
+  "front": "Ultrasound target for hip injection",
+  "back": "Anterior capsular recess at the femoral head-neck junction.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 21,
+  "front": "Needle path for ultrasound-guided hip injection",
+  "back": "In plane, distal to proximal, lateral to the femoral neurovascular bundle.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 21,
+  "front": "Vessel to identify with Doppler on the anterior hip",
+  "back": "Ascending branch of the lateral femoral circumflex artery.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 21,
+  "front": "Typical hip injectate",
+  "back": "Triamcinolone 40 mg with 3 to 5 mL local anesthetic through a 22 gauge spinal needle.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 21,
+  "front": "Timing of hip injection before arthroplasty",
+  "back": "Avoid within about 3 months because of prosthetic infection risk.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 21,
+  "front": "Adult ultrasound criterion for hip effusion",
+  "back": "Capsule-bone distance above about 7 mm, or about 1 mm more than the other side.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 21,
+  "front": "Positive diagnostic hip injection",
+  "back": "At least about 50% relief during the anesthetic window.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 21,
+  "front": "Guideline position on hyaluronic acid and PRP for hip osteoarthritis",
+  "back": "Advised against for routine use.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 21,
+  "front": "Kocher criteria",
+  "back": "Fever above 38.5 C, non-weight-bearing, ESR 40 or more, white count above 12,000.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 21,
+  "front": "Motor check before discharge after hip injection",
+  "back": "Knee extension, since femoral nerve spread can cause falls.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 21,
+  "front": "Groin pain on long-term corticosteroids with normal radiograph",
+  "back": "MRI for avascular necrosis before any injection.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 21,
+  "front": "Anticoagulants and peripheral hip joint injection",
+  "back": "Usually continued; low bleeding risk.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 21,
+  "front": "Chronic prosthetic joint infection synovial threshold",
+  "back": "About 3,000 white cells per microliter with neutrophils above 80%.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 21,
+  "front": "First movement often lost in hip osteoarthritis",
+  "back": "Internal rotation.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 22,
+  "front": "Main cause of greater trochanteric pain syndrome",
+  "back": "Gluteus medius and minimus tendinopathy.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 22,
+  "front": "Provocative test for gluteal tendinopathy",
+  "back": "Single-leg stance for 30 seconds reproducing lateral hip pain.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 22,
+  "front": "Best-supported treatment for gluteal tendinopathy",
+  "back": "Education about compressive positions plus progressive loading exercise.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 22,
+  "front": "Trochanteric injectate",
+  "back": "Triamcinolone 40 mg with 3 to 5 mL of 1% lidocaine.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 22,
+  "front": "Large bursa targeted in lateral hip injection",
+  "back": "Subgluteus maximus bursa.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 22,
+  "front": "New Trendelenburg limp after repeated trochanteric injections",
+  "back": "Suspect gluteus medius tear; image and refer.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 22,
+  "front": "Meralgia paresthetica",
+  "back": "Lateral femoral cutaneous nerve entrapment: anterolateral thigh burning, no weakness.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 22,
+  "front": "Iliopsoas injection needle direction",
+  "back": "In plane, lateral to medial, beneath the tendon over the pelvic brim.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 22,
+  "front": "Required check after iliopsoas injection",
+  "back": "Quadriceps strength, because the femoral nerve can be anesthetized.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 22,
+  "front": "Anticoagulated patient with sudden groin pain and weak knee extension",
+  "back": "Iliopsoas hematoma compressing the femoral nerve; urgent imaging.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 22,
+  "front": "Sciatic nerve position at the ischial tuberosity",
+  "back": "Lateral to the hamstring origin.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 22,
+  "front": "Ischial injection needle direction",
+  "back": "In plane, medial to lateral.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 22,
+  "front": "Hamstring avulsion commonly referred for early repair",
+  "back": "Complete avulsion of 2 or 3 tendons with more than about 2 cm retraction.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 22,
+  "front": "Internal versus external snapping hip",
+  "back": "Internal: iliopsoas over pelvic brim. External: iliotibial band or gluteus maximus over trochanter.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 22,
+  "front": "Psoas abscess suspicion",
+  "back": "Fever, groin pain, hip held flexed: cross-sectional imaging, cultures, drainage, not injection.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 23,
+  "front": "Which landmark knee portal is preferred in the extended knee?",
+  "back": "Superolateral: about 1 cm above and 1 cm lateral to the superolateral corner of the patella.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 23,
+  "front": "Where does the suprapatellar recess lie on ultrasound?",
+  "back": "Deep to the quadriceps tendon, between the suprapatellar fat pad and the prefemoral fat pad.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 23,
+  "front": "Ultrasound-guided knee injection: usual needle path?",
+  "back": "In-plane from lateral to medial beneath the quadriceps tendon into the recess, knee flexed 20 to 30 degrees.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 23,
+  "front": "Ottawa knee rules: which findings call for radiographs?",
+  "back": "Age 55 or older, isolated patellar or fibular head tenderness, cannot flex to 90 degrees, or cannot take 4 steps.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 23,
+  "front": "Synovial white cell count in normal fluid?",
+  "back": "Fewer than 200 cells per microliter.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 23,
+  "front": "Synovial white cell count defining noninflammatory fluid?",
+  "back": "Fewer than 2,000 cells per microliter.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 23,
+  "front": "Synovial findings that raise strong concern for septic arthritis in a native joint?",
+  "back": "Over 50,000 white cells with more than 90 percent neutrophils, though infection can occur with lower counts.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 23,
+  "front": "Fat droplets on bloody knee aspirate after trauma mean what?",
+  "back": "Lipohemarthrosis, indicating an intra-articular fracture such as tibial plateau fracture.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 23,
+  "front": "Crystal appearance in pseudogout under polarized light?",
+  "back": "Rhomboid or rod-shaped calcium pyrophosphate crystals with weak positive birefringence.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 23,
+  "front": "Typical knee corticosteroid dose?",
+  "back": "Triamcinolone acetonide 40 mg, or methylprednisolone 40 to 80 mg, with 3 to 5 mL of local anesthetic.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 23,
+  "front": "Usual limit and spacing of knee corticosteroid injections?",
+  "back": "About 3 to 4 per year per joint, at least 3 months apart.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 23,
+  "front": "How long before knee arthroplasty should injections be avoided?",
+  "back": "About 3 months, because of higher prosthetic joint infection risk.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 23,
+  "front": "ACR 2019 position on PRP for knee osteoarthritis?",
+  "back": "Strongly recommends against, largely because preparations are not standardized.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 23,
+  "front": "How do timing features separate postinjection flare from infection?",
+  "back": "Flare starts within 24 hours and settles; symptoms that begin or worsen after 48 hours suggest infection.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 23,
+  "front": "Should apixaban be stopped for a knee injection?",
+  "back": "Usually no; peripheral joint injection is low bleeding risk.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 24,
+  "front": "Which tendons form the pes anserinus?",
+  "back": "Sartorius, gracilis and semitendinosus.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 24,
+  "front": "Where is the pes anserine injection target?",
+  "back": "About 5 cm below the medial joint line, between the pes tendons and the medial collateral ligament.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 24,
+  "front": "Usual pes anserine injection dose?",
+  "back": "Triamcinolone 20 to 40 mg with 2 to 3 mL of 1% lidocaine using a 25-gauge needle.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 24,
+  "front": "Most common organism in septic prepatellar bursitis?",
+  "back": "Staphylococcus aureus.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 24,
+  "front": "Where should a suspected septic prepatellar bursa be aspirated?",
+  "back": "From the lateral side through intact, non-cellulitic skin, before antibiotics.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 24,
+  "front": "Does a low bursal cell count exclude septic bursitis?",
+  "back": "No; counts are often far lower than in septic arthritis.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 24,
+  "front": "Typical finding of iliotibial band syndrome on compression testing?",
+  "back": "Lateral epicondyle pain near 30 degrees of knee flexion (Noble test).",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 24,
+  "front": "Where is corticosteroid placed for iliotibial band syndrome?",
+  "back": "Deep to the band over the lateral femoral epicondyle, not into the band.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 24,
+  "front": "Which nerve is at risk at the fibular neck?",
+  "back": "The common fibular (peroneal) nerve.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 24,
+  "front": "First-line treatment for patellar tendinopathy?",
+  "back": "Progressive tendon loading (isometric, heavy slow resistance or eccentric) for at least 12 weeks.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 24,
+  "front": "Why avoid corticosteroid around the patellar tendon?",
+  "back": "Risk of tendon rupture and poorer longer-term outcomes.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 24,
+  "front": "Anatomic site of a popliteal (Baker) cyst?",
+  "back": "Between the medial head of gastrocnemius and the semimembranosus tendon.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 24,
+  "front": "What must be excluded in a swollen calf with a popliteal cyst?",
+  "back": "Deep vein thrombosis, using duplex ultrasound.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 24,
+  "front": "Safe ultrasound approach for popliteal cyst aspiration?",
+  "back": "Patient prone, in-plane from the medial side, away from the popliteal vessels and tibial nerve.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 24,
+  "front": "Which genicular nerves are usually targeted for radiofrequency ablation?",
+  "back": "Superomedial, superolateral and inferomedial genicular nerves.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 25,
+  "front": "Landmark for the anteromedial ankle injection?",
+  "back": "Soft depression just medial to the tibialis anterior tendon at the joint line, ankle slightly plantar flexed.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 25,
+  "front": "Which structures lie between extensor hallucis longus and extensor digitorum longus at the ankle?",
+  "back": "Dorsalis pedis artery and deep fibular nerve.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 25,
+  "front": "Typical tibiotalar corticosteroid dose and volume?",
+  "back": "Triamcinolone 20 to 40 mg with local anesthetic, total about 3 to 4 mL.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 25,
+  "front": "Which motions mainly test the subtalar joint?",
+  "back": "Inversion and eversion.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 25,
+  "front": "Guidance advised for subtalar injection?",
+  "back": "Ultrasound or fluoroscopy, using a small volume of about 1 to 2 mL.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 25,
+  "front": "Order of structures behind the medial malleolus?",
+  "back": "Tibialis posterior, flexor digitorum longus, posterior tibial artery and veins, tibial nerve, flexor hallucis longus.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 25,
+  "front": "Which nerve runs near the fibular tendons behind the lateral malleolus?",
+  "back": "The sural nerve.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 25,
+  "front": "Ottawa ankle rule bone tenderness sites for ankle films?",
+  "back": "Posterior edge or tip of the distal 6 cm of either malleolus.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 25,
+  "front": "Ottawa foot rule tenderness sites?",
+  "back": "Base of the fifth metatarsal or the navicular.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 25,
+  "front": "Persistent ankle pain 6 to 8 weeks after a sprain: what to seek?",
+  "back": "Talar osteochondral lesion, tendon tear, syndesmotic injury or occult fracture, usually with MRI.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 25,
+  "front": "Is corticosteroid appropriate around the Achilles tendon?",
+  "back": "No; it risks rupture.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 25,
+  "front": "Corticosteroid for posterior tibial tendon dysfunction?",
+  "back": "Generally avoided because of rupture and arch collapse; use bracing, therapy and referral.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 25,
+  "front": "Warm swollen neuropathic foot with intact skin suggests what?",
+  "back": "Acute Charcot neuroarthropathy (consider infection): offload and refer.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 25,
+  "front": "Tarsal tunnel syndrome compresses which nerve?",
+  "back": "The tibial nerve or its branches under the flexor retinaculum.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 25,
+  "front": "Is hyaluronic acid FDA approved for the ankle?",
+  "back": "No; ankle use is off-label with limited evidence.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 26,
+  "front": "Classic symptom of plantar fasciopathy?",
+  "back": "Medial heel pain worst on the first steps in the morning or after rest.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 26,
+  "front": "Positive calcaneal squeeze test suggests what?",
+  "back": "Calcaneal stress fracture.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 26,
+  "front": "Plantar fascia thickness on ultrasound supporting fasciopathy?",
+  "back": "More than about 4 mm.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 26,
+  "front": "First-line care for plantar fasciopathy?",
+  "back": "Load modification, calf and fascia stretching, heel raise strengthening, cushioned footwear and orthoses.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 26,
+  "front": "Main lasting risks of heel corticosteroid injection?",
+  "back": "Plantar fascia rupture and heel fat pad atrophy.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 26,
+  "front": "Where is corticosteroid placed for plantar fasciopathy?",
+  "back": "Deep to the fascial origin from a medial approach, avoiding the fat pad.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 26,
+  "front": "Entrapped nerve that mimics plantar fasciopathy?",
+  "back": "First branch of the lateral plantar nerve (Baxter nerve).",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 26,
+  "front": "Most common web space for Morton neuroma?",
+  "back": "The third, between the third and fourth metatarsal heads.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 26,
+  "front": "What is the Mulder sign?",
+  "back": "A painful click when the metatarsal heads are squeezed while the web space is pressed.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 26,
+  "front": "Preferred approach and steroid dose for Morton neuroma injection?",
+  "back": "Dorsal approach with triamcinolone 10 to 20 mg in a small volume.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 26,
+  "front": "Entry for first metatarsophalangeal joint injection?",
+  "back": "Dorsomedial, medial to the extensor hallucis longus tendon, with gentle traction.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 26,
+  "front": "Positive dorsal drawer at the second toe suggests what?",
+  "back": "Plantar plate tear; protect the joint and avoid repeated steroid.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 26,
+  "front": "Heel pain in an active child aged 8 to 14 is usually what?",
+  "back": "Calcaneal apophysitis (Sever disease); no injection.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 26,
+  "front": "Serum urate target on urate-lowering therapy?",
+  "back": "Below 6 mg/dL.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 26,
+  "front": "When is plantar fascia surgery considered?",
+  "back": "After 6 to 12 months of documented conservative care with disabling pain.",
+  "domain": "lower_extremity"
+ },
+ {
+  "chapter": 27,
+  "front": "Core findings of a myofascial trigger point?",
+  "back": "A tender spot in a taut band that reproduces the patient's familiar pain.",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 27,
+  "front": "Difference between active and latent trigger points?",
+  "back": "Active points cause spontaneous familiar pain; latent points hurt only when pressed.",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 27,
+  "front": "Referral pattern of the upper trapezius?",
+  "back": "Side of the neck and temple.",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 27,
+  "front": "Which muscle's trigger points can mimic shoulder disease with anterior shoulder and arm pain?",
+  "back": "Infraspinatus.",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 27,
+  "front": "Age and laboratory clues to polymyalgia rheumatica?",
+  "back": "Age over 50, girdle stiffness and raised ESR or CRP; screen for giant cell arteritis.",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 27,
+  "front": "How does dry needling compare with anesthetic injection?",
+  "back": "Pain relief is generally similar; anesthetic may reduce soreness.",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 27,
+  "front": "Does adding corticosteroid to trigger point injection help?",
+  "back": "It has not been shown to improve results and adds muscle and skin risk.",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 27,
+  "front": "Maximum plain lidocaine dose?",
+  "back": "About 4.5 mg/kg, maximum 300 mg.",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 27,
+  "front": "Maximum plain bupivacaine dose?",
+  "back": "About 2.5 mg/kg, maximum 175 mg.",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 27,
+  "front": "How should the upper trapezius be needled safely?",
+  "back": "Lift it with a pincer grasp and direct the needle away from the chest wall.",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 27,
+  "front": "Ultrasound findings of pneumothorax?",
+  "back": "Absent lung sliding and B-lines; a lung point confirms it.",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 27,
+  "front": "Initial lipid emulsion bolus for local anesthetic toxicity?",
+  "back": "20 percent lipid over 2 to 3 minutes: about 100 mL if 70 kg or more, 1.5 mL/kg if under 70 kg, then infusion.",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 27,
+  "front": "CPT codes for trigger point injection?",
+  "back": "20552 for 1 or 2 muscles; 20553 for 3 or more muscles.",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 27,
+  "front": "CPT codes for dry needling?",
+  "back": "20560 for 1 or 2 muscles; 20561 for 3 or more muscles.",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 27,
+  "front": "Is botulinum toxin FDA approved for myofascial pain?",
+  "back": "No, and trial results are inconsistent.",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 28,
+  "front": "Red-flag syndrome with urinary retention and saddle anesthesia",
+  "back": "Cauda equina syndrome: emergency MRI and same-day spine surgical evaluation",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 28,
+  "front": "Likely diagnosis: sacral pain after minor misstep, osteoporosis, long-term prednisone",
+  "back": "Sacral insufficiency fracture; obtain MRI or CT because radiographs often miss it",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 28,
+  "front": "Fortin finger sign",
+  "back": "Patient points just inferomedial to the posterior superior iliac spine, favoring sacroiliac pain",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 28,
+  "front": "Five sacroiliac provocation tests",
+  "back": "Distraction, compression, thigh thrust, Gaenslen and sacral thrust",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 28,
+  "front": "Number of positive provocation tests that raises likelihood of sacroiliac pain",
+  "back": "3 or more that reproduce familiar pain",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 28,
+  "front": "Working reference standard for sacroiliac joint pain",
+  "back": "Relief after an image-guided, small-volume anesthetic block",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 28,
+  "front": "Target for ultrasound-guided sacroiliac injection",
+  "back": "Inferior third of the joint, near the second sacral foramen",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 28,
+  "front": "Typical sacroiliac injection volume",
+  "back": "About 2 to 3 mL total, such as triamcinolone 40 mg with anesthetic",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 28,
+  "front": "Structures at risk medial and inferolateral to the sacroiliac joint",
+  "back": "Sacral foramina medially; sciatic notch with superior gluteal vessels and sciatic nerve inferolaterally",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 28,
+  "front": "Preferred steroid for cervical transforaminal epidural injection",
+  "back": "Dexamethasone, because it is nonparticulate and less likely to occlude arteries",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 28,
+  "front": "FDA 2014 epidural corticosteroid warning",
+  "back": "Rare serious neurologic events including vision loss, stroke, paralysis and death",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 28,
+  "front": "Nerve supply of the L4-L5 facet joint",
+  "back": "L3 and L4 medial branches",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 28,
+  "front": "Medicare threshold before lumbar facet radiofrequency",
+  "back": "Generally 2 diagnostic medial branch blocks with at least 80 percent relief each",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 28,
+  "front": "Anticoagulants before sacroiliac joint injection",
+  "back": "Low bleeding risk procedure, so anticoagulation is usually continued",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 28,
+  "front": "First-line care for pregnancy pelvic girdle pain",
+  "back": "Education, pelvic support belt and supervised exercise",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 29,
+  "front": "Ultrasound appearance of a peripheral nerve in short axis",
+  "back": "Honeycomb pattern of dark fascicles within bright connective tissue",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 29,
+  "front": "Maximum plain lidocaine dose",
+  "back": "About 4.5 mg/kg, not above 300 mg",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 29,
+  "front": "Maximum lidocaine with epinephrine",
+  "back": "About 7 mg/kg, not above 500 mg",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 29,
+  "front": "Commonly used plain bupivacaine ceiling",
+  "back": "About 2.5 mg/kg, not above 175 mg",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 29,
+  "front": "Milligrams in 20 mL of 1 percent lidocaine",
+  "back": "200 mg",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 29,
+  "front": "Early warning signs of local anesthetic systemic toxicity",
+  "back": "Circumoral numbness, metallic taste, tinnitus, agitation, confusion",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 29,
+  "front": "Lipid emulsion dose for patients under 70 kg",
+  "back": "20 percent: 1.5 mL/kg over 2 to 3 minutes, then 0.25 mL/kg/min",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 29,
+  "front": "Signs of intraneural injection",
+  "back": "Sharp electric pain, high injection pressure or swelling of the nerve",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 29,
+  "front": "Suprascapular nerve root levels",
+  "back": "C5 and C6, from the upper trunk of the brachial plexus",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 29,
+  "front": "Needle target that lowers pneumothorax risk in suprascapular block",
+  "back": "Floor of the supraspinous fossa, needle in plane and tip visible",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 29,
+  "front": "Landmark for greater occipital nerve block",
+  "back": "About one third from the external occipital protuberance toward the mastoid, medial to the artery",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 29,
+  "front": "Nerve affected in meralgia paresthetica",
+  "back": "Lateral femoral cutaneous nerve (L2 and L3), sensory only",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 29,
+  "front": "Genicular nerve usually not targeted and why",
+  "back": "Inferolateral, because it lies near the common peroneal nerve",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 29,
+  "front": "Fluid used in several small carpal hydrodissection trials",
+  "back": "5 percent dextrose in water",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 29,
+  "front": "Why avoid long-acting block with possible compartment syndrome",
+  "back": "It masks pain that should prompt fasciotomy",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 30,
+  "front": "Usual duration of conservative care before tendon procedures",
+  "back": "At least 3 months and often 6 months of progressive loading",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 30,
+  "front": "Ligament at risk during common extensor tenotomy",
+  "back": "Lateral ulnar collateral ligament; injury causes posterolateral rotatory instability",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 30,
+  "front": "Corticosteroid inside a tendon",
+  "back": "Avoided because it weakens collagen and raises rupture risk",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 30,
+  "front": "Common needle gauge range for percutaneous needle tenotomy",
+  "back": "About 18 to 22 gauge",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 30,
+  "front": "Fraction of plantar fascia that release should not exceed",
+  "back": "About half of its width",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 30,
+  "front": "Nerve at special risk in percutaneous trigger thumb release",
+  "back": "Radial digital nerve, which crosses obliquely near the A1 pulley",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 30,
+  "front": "Conventional genicular radiofrequency settings",
+  "back": "About 80 degrees Celsius for 60 to 90 seconds or longer",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 30,
+  "front": "Pulsed radiofrequency temperature limit",
+  "back": "At or below about 42 degrees Celsius; neuromodulatory rather than destructive",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 30,
+  "front": "Usual duration of relief after genicular radiofrequency ablation",
+  "back": "Commonly about 6 to 12 months; temporary because nerves regrow",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 30,
+  "front": "Before radiofrequency in a patient with a defibrillator",
+  "back": "Coordinate a plan with the device team",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 30,
+  "front": "Contraindications to cryoneurolysis",
+  "back": "Cryoglobulinemia, cold urticaria, paroxysmal cold hemoglobinuria, Raynaud disease",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 30,
+  "front": "Temporary peripheral nerve stimulation lead duration",
+  "back": "Up to about 60 days",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 30,
+  "front": "Regulatory status of most umbilical or amniotic joint injections",
+  "back": "Not FDA approved for joint or tendon pain; infections reported",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 30,
+  "front": "Best supported shockwave indications",
+  "back": "Chronic plantar heel pain and calcific rotator cuff tendinopathy",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 30,
+  "front": "Genicular artery embolization status",
+  "back": "Largely investigational for knee osteoarthritis",
+  "domain": "spine_nerve_advanced"
+ },
+ {
+  "chapter": 31,
+  "front": "First drug for anaphylaxis",
+  "back": "Intramuscular epinephrine 1 mg/mL, 0.01 mg/kg, maximum 0.5 mg adult, 0.3 mg child",
+  "domain": "safety_practice"
+ },
+ {
+  "chapter": 31,
+  "front": "Site and repeat interval for anaphylaxis epinephrine",
+  "back": "Anterolateral thigh; repeat every 5 to 15 minutes if needed",
+  "domain": "safety_practice"
+ },
+ {
+  "chapter": 31,
+  "front": "Pulse pattern that favors vasovagal reaction",
+  "back": "Bradycardia with pallor and rapid recovery when supine",
+  "domain": "safety_practice"
+ },
+ {
+  "chapter": 31,
+  "front": "Timing of a corticosteroid flare",
+  "back": "Begins within hours and settles within about 48 to 72 hours",
+  "domain": "safety_practice"
+ },
+ {
+  "chapter": 31,
+  "front": "Timing that suggests joint infection after injection",
+  "back": "Worsening pain and swelling starting 2 days or more afterward",
+  "domain": "safety_practice"
+ },
+ {
+  "chapter": 31,
+  "front": "Synovial white cell count that strongly suggests septic arthritis",
+  "back": "Above 50,000 per microliter, but lower counts do not exclude it",
+  "domain": "safety_practice"
+ },
+ {
+  "chapter": 31,
+  "front": "First step for stable suspected septic joint",
+  "back": "Aspirate for studies before giving antibiotics",
+  "domain": "safety_practice"
+ },
+ {
+  "chapter": 31,
+  "front": "Kanavel signs",
+  "back": "Fusiform swelling, flexed posture, sheath tenderness, pain on passive extension",
+  "domain": "safety_practice"
+ },
+ {
+  "chapter": 31,
+  "front": "Sign of compartment syndrome despite pulses",
+  "back": "Pain out of proportion and pain with passive stretch",
+  "domain": "safety_practice"
+ },
+ {
+  "chapter": 31,
+  "front": "Treatment of tension pneumothorax",
+  "back": "Immediate needle decompression followed by chest tube",
+  "domain": "safety_practice"
+ },
+ {
+  "chapter": 31,
+  "front": "Interaction causing Cushing syndrome after triamcinolone",
+  "back": "Strong CYP3A4 inhibitors such as ritonavir",
+  "domain": "safety_practice"
+ },
+ {
+  "chapter": 31,
+  "front": "HIV postexposure prophylaxis timing and duration",
+  "back": "Ideally within hours, no later than 72 hours, for 28 days",
+  "domain": "safety_practice"
+ },
+ {
+  "chapter": 31,
+  "front": "Average HIV risk after percutaneous exposure to infected blood",
+  "back": "About 0.23 percent (classically quoted as 0.3)",
+  "domain": "safety_practice"
+ },
+ {
+  "chapter": 31,
+  "front": "Hepatitis C postexposure prophylaxis",
+  "back": "None available; test RNA at 3 to 6 weeks and antibody later",
+  "domain": "safety_practice"
+ },
+ {
+  "chapter": 31,
+  "front": "CDC injection safety rule",
+  "back": "One needle, one syringe, one time; single-dose vials for one patient",
+  "domain": "safety_practice"
+ },
+ {
+  "chapter": 32,
+  "front": "Dressing and bathing advice after routine joint injection",
+  "back": "Remove dressing after about 24 hours; delay soaking about 48 hours",
+  "domain": "safety_practice"
+ },
+ {
+  "chapter": 32,
+  "front": "Activity limit after tendon sheath injection",
+  "back": "Avoid forceful use of that tendon for about 1 to 2 weeks",
+  "domain": "safety_practice"
+ },
+ {
+  "chapter": 32,
+  "front": "Sport rule relevant to glucocorticoid injection",
+  "back": "WADA restricts glucocorticoid injections in competition; check for exemption need",
+  "domain": "safety_practice"
+ },
+ {
+  "chapter": 32,
+  "front": "Tool with 3 items for pain, enjoyment and activity",
+  "back": "PEG scale",
+  "domain": "safety_practice"
+ },
+ {
+  "chapter": 32,
+  "front": "Clinically meaningful pain reduction for chronic pain",
+  "back": "About 2 points or 30 percent on a 0 to 10 scale",
+  "domain": "safety_practice"
+ },
+ {
+  "chapter": 32,
+  "front": "Common yearly corticosteroid limit per joint",
+  "back": "About 3 to 4, at least 3 months apart",
+  "domain": "safety_practice"
+ },
+ {
+  "chapter": 32,
+  "front": "Interval many surgeons want between joint injection and arthroplasty",
+  "back": "About 3 months",
+  "domain": "safety_practice"
+ },
+ {
+  "chapter": 32,
+  "front": "CPT code for major joint injection without ultrasound",
+  "back": "20610",
+  "domain": "safety_practice"
+ },
+ {
+  "chapter": 32,
+  "front": "CPT code for major joint injection with ultrasound and permanent recording",
+  "back": "20611",
+  "domain": "safety_practice"
+ },
+ {
+  "chapter": 32,
+  "front": "Guidance code not added to 20604, 20606 or 20611",
+  "back": "76942",
+  "domain": "safety_practice"
+ },
+ {
+  "chapter": 32,
+  "front": "CPT codes for trigger point injections",
+  "back": "20552 for 1 or 2 muscles; 20553 for 3 or more",
+  "domain": "safety_practice"
+ },
+ {
+  "chapter": 32,
+  "front": "HCPCS units for 40 mg triamcinolone acetonide (J3301)",
+  "back": "4 units, at 10 mg per unit",
+  "domain": "safety_practice"
+ },
+ {
+  "chapter": 32,
+  "front": "Modifier for a significant separately identifiable same-day visit",
+  "back": "Modifier 25",
+  "domain": "safety_practice"
+ },
+ {
+  "chapter": 32,
+  "front": "Commonly used beyond-use limit for opened multidose vials",
+  "back": "28 days unless the manufacturer states otherwise",
+  "domain": "safety_practice"
+ },
+ {
+  "chapter": 32,
+  "front": "Key immediate data point for a diagnostic injection",
+  "back": "Change in pain with the most provocative movement during anesthetic effect",
+  "domain": "safety_practice"
+ }
+]
